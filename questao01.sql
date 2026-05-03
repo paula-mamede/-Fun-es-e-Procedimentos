@@ -29,6 +29,7 @@ BEGIN
     JOIN takes t   ON s.ID = t.ID
     JOIN course c  ON t.course_id = c.course_id
     WHERE t.grade = p_grade;
+END;
 
 -- Q2
 
